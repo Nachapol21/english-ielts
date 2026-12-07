@@ -1,0 +1,12 @@
+{
+  "name": "english-ielts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "เว็บฝึกอังกฤษส่วนตัว + เตรียม IELTS (PWA ไม่มี dependency ไม่ต้อง npm install)",
+  "scripts": {
+    "test": "node --test",
+    "serve": "python -m http.server 8090 --bind 127.0.0.1",
+    "icons": "node tools/make-icons.mjs"
+  }
+}

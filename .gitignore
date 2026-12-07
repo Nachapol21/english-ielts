@@ -1,0 +1,6 @@
+# ไฟล์สำรองข้อมูลที่ export จากแอป (มีข้อมูลส่วนตัว)
+*backup*.json
+english-ielts-*.json
+node_modules/
+.DS_Store
+Thumbs.db
