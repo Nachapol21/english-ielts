@@ -9,6 +9,14 @@ HTML + CSS + ES modules ล้วน ไม่มี framework ไม่มี b
 - ตรวจ Listening/Reading อัตโนมัติ เป็นแบนด์ประมาณ · Writing/Speaking ตรวจเองด้วย checklist + เลือกแบนด์รายเกณฑ์
 - ปุ่ม "คัดลอกไปให้ทอร์ตี้ตรวจ" · streak · ปฏิทิน 30 วัน · กราฟแบนด์ · export/import ข้อมูล
 
+## เว็บที่ขึ้นแล้ว (GitHub Pages)
+
+- เว็บ: https://nachapol21.github.io/english-ielts/ · repo (สาธารณะ): https://github.com/Nachapol21/english-ielts
+- URL เปิดได้ทุกคนที่มีลิงก์ แต่ **ข้อมูลความคืบหน้าอยู่ใน IndexedDB ของเครื่องที่ใช้เท่านั้น** ไม่มีใครเห็น และไม่ซิงก์ระหว่าง iPhone กับคอม (ย้ายด้วย export/import ในตั้งค่า)
+- ติดตั้งบน iPhone: เปิดลิงก์ด้วย **Safari** → ปุ่มแชร์ → **"เพิ่มไปยังหน้าจอโฮม"** แล้วเปิดจากไอคอน (ใช้ออฟไลน์ได้ ไมค์ใช้ได้เพราะเป็น https)
+- อัปเดตเว็บ: แก้ไฟล์ → `npm test` → เพิ่มเลข `VERSION` ใน `sw.js` → `git commit` → `git push` (ทุกครั้งต้องได้รับอนุญาตจากผู้ใช้ก่อน) · GitHub Pages สร้างใหม่ภายใน ~1 นาที
+- ห้าม commit ไฟล์สำรองที่ export จากแอป (`.gitignore` กันไว้แล้ว)
+
 ## วิธีรัน
 ```
 npm run serve        # แล้วเปิด http://127.0.0.1:8090
